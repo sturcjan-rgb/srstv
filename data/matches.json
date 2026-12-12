@@ -50,6 +50,16 @@
     "embed": "5647a456-cc57-4d90-9225-68262c469ff9"
   },
   {
+    "date": "27. 12. 2026",
+    "time": "15:00",
+    "home": "SK Slavia Praha ERA NBK",
+    "away": "Sršni Photomate Písek",
+    "phase": "Základní část",
+    "us": "away",
+    "season": "2026/2027",
+    "embed": "5647a456-cc57-4d90-9225-68262c469ff9"
+  },
+  {
     "date": "22. 12. 2026",
     "time": "18:00",
     "home": "Sršni Photomate Písek",
@@ -214,6 +224,16 @@
     "time": "18:00",
     "home": "Sršni Photomate Písek",
     "away": "SK Slavia Praha",
+    "phase": "Základní část",
+    "us": "home",
+    "season": "2026/2027",
+    "embed": "bea6c6a3-4a72-4ed5-8fd6-6bb61622a27e"
+  },
+  {
+    "date": "23. 10. 2026",
+    "time": "18:00",
+    "home": "Sršni Photomate Písek",
+    "away": "SK Slavia Praha ERA NBK",
     "phase": "Základní část",
     "us": "home",
     "season": "2026/2027",
@@ -550,6 +570,16 @@
     "embed": "798db06e-7567-4974-871b-5e297b5ec5f5"
   },
   {
+    "date": "20. 12. 2025",
+    "time": "18:00",
+    "home": "SK Slavia Praha ERA NBK",
+    "away": "Sršni Photomate Písek",
+    "phase": "Základní část",
+    "us": "away",
+    "season": "2025/2026",
+    "embed": "798db06e-7567-4974-871b-5e297b5ec5f5"
+  },
+  {
     "date": "14. 12. 2025",
     "time": "17:00",
     "home": "Sršni Photomate Písek",
@@ -654,6 +684,16 @@
     "time": "17:00",
     "home": "Sršni Photomate Písek",
     "away": "SK Slavia Praha",
+    "phase": "Základní část",
+    "us": "home",
+    "season": "2025/2026",
+    "embed": "5b40a93d-3493-4b8b-b574-900b4a20a1de"
+  },
+  {
+    "date": "19. 10. 2025",
+    "time": "17:00",
+    "home": "Sršni Photomate Písek",
+    "away": "SK Slavia Praha ERA NBK",
     "phase": "Základní část",
     "us": "home",
     "season": "2025/2026",
